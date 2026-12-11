@@ -1,0 +1,34 @@
+? Verifying lockfile against supply-chain policies (72 entries)...
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +45
++++++++++++++++++++++++++++++++++++++++++++++
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/ubuntu/.local/share/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 45, reused 38, downloaded 7, added 45, done
+✓ Lockfile passes supply-chain policies (72 entries in 475ms)
+Update available! 11.29.0 → 12.29.0.
+Changelog: https://pnpm.io/v/12.29.0
+To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -
+
+devDependencies:
++ nock 14.0.14
++ vitest 5.1.1
+
+Done in 1s using pnpm v11.29.0
+$ vitest run
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.1 [39m[90m/home/ubuntu/vitest-reused-process[39m
+
+ [32m✓[39m test/leak-report.test.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 977[2mms[22m[39m
+   [32m✓[39m with isolate: false on forks [2m(1)[22m
+     [33m[2m✓[22m[39m reports what each file left for the next file in its process, and what the reset put back[33m 528[2mms[22m[39m
+   [32m✓[39m with the recycling pool [2m(1)[22m
+     [33m[2m✓[22m[39m reports what each file left for the next file in its process, and what the reset put back[33m 447[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m   Start at [22m 19:51:49
+[2m   Duration [22m 1.11s[2m (tests 96%, transform 2%, import 1%)[22m
+

@@ -1,0 +1,3 @@
+ Test Files  503 failed | 1377 passed (1880)
+      Tests  918 failed | 17712 passed | 4 expected fail | 3 skipped (18637)
+Wall: 151.0s
